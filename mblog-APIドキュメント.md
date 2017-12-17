@@ -3,7 +3,9 @@ APIとのデータの送受信にはJSONを利用します。
 
 ## エラーレスポンス
 エラーが発生した場合、エラーを表現するオブジェクトを含んだエラーレスポンスが返却されます。
+
 このオブジェクトには、エラーの内容を説明するmessageプロパティが含まれます。
+
 ```
 {"message":"token invalid"}
 ```
@@ -37,6 +39,7 @@ Authorization: Bearer 1234567890abcdef
 GET /articles 
 ```
 
+#### response
 ```
 HTTP/1.1 200 OK
 [
@@ -62,6 +65,7 @@ HTTP/1.1 200 OK
 GET /articles/:id
 ```
 
+#### response
 ```
 HTTP/1.1 200 OK
 {
@@ -83,13 +87,17 @@ HTTP/1.1 200 OK
 
 ```
 POST /articles
+```
 
+#### input
+```
 {
     "title": "Alice in wonderland",
     "body": "hogehoge",
 }
 ```
 
+#### response
 ```
 HTTP/1.1 200 OK
 {
@@ -108,15 +116,18 @@ HTTP/1.1 200 OK
 
 ### PUT /articles/:id
 記事を更新します
-
 ```
-PUT /articles/1
+PUT /articles/:id
+```
 
+#### input
+```
 {
     "title": "Bible",
 }
 ```
 
+#### response
 ```
 HTTP/1.1 200 OK
 {
@@ -131,4 +142,15 @@ HTTP/1.1 200 OK
   },
   "favorite_users": []
 }
+```
+
+### DELETE /articles/:id
+記事を削除します
+```
+DELETE /articles/:id
+```
+
+#### response
+```
+HTTP/1.1 204 No Content
 ```
