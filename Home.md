@@ -22,6 +22,6 @@ Authorization: Bearer 1234567890abcdef
 アクセストークンの取得方法は後述のアクセストークンAPIを参照して下さい。
 
 ## APIエンドポイント
-[アクセストークンAPI](https://github.com/kuranari/mblog/wiki/アクセストークンAPI)
-[記事API](https://github.com/kuranari/mblog/wiki/記事API)
-[お気に入りAPI](https://github.com/kuranari/mblog/wiki/お気に入りAPI)
+- [アクセストークンAPI](https://github.com/kuranari/mblog/wiki/アクセストークンAPI)
+- [記事API](https://github.com/kuranari/mblog/wiki/記事API)
+- [お気に入りAPI](https://github.com/kuranari/mblog/wiki/お気に入りAPI)
