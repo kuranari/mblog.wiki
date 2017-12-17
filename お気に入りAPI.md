@@ -1,4 +1,4 @@
-## 投稿
+## お気に入り
 記事のお気に入りを表します
 
 ### PUT /articles/:id/favorites
