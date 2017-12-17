@@ -7,7 +7,9 @@ APIとのデータの送受信にはJSONを利用します。
 このオブジェクトには、エラーの内容を説明するmessageプロパティが含まれます。
 
 ```
-{"message":"token invalid"}
+{
+  "message": "token invalid"
+}
 ```
 
 ## 認証認可
