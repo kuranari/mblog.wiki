@@ -20,7 +20,13 @@ GET /signup
 HTTP/1.1 200 OK
 
 {
-  "api_token": "i786vTYFDYKiZHtNzR3f8JR1"
+  "api_token": "i786vTYFDYKiZHtNzR3f8JR1",
+  "user": {
+    "id": 1,
+    "email": "t.kuranari@example.com",
+    "created_at": "2017-12-19T13:44:44.000Z",
+    "updated_at": "2017-12-19T13:44:44.000Z"
+  }
 }
 ```
 
@@ -43,6 +49,12 @@ GET /signup
 HTTP/1.1 200 OK
 
 {
-  "api_token": "i786vTYFDYKiZHtNzR3f8JR1"
+  "api_token": "i786vTYFDYKiZHtNzR3f8JR1",
+  "user": {
+    "id": 1,
+    "email": "t.kuranari@example.com",
+    "created_at": "2017-12-19T13:44:44.000Z",
+    "updated_at": "2017-12-19T13:44:44.000Z"
+  }
 }
 ```
